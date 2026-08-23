@@ -3,6 +3,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 
+import ChatwootLoader from "./ChatwootLoader";
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-jakarta',
@@ -41,7 +42,8 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${jakarta.variable} font-sans antialiased`}>{children}</body>
+      <body className={`${jakarta.variable} font-sans antialiased`}>{children}        <ChatwootLoader />
+      </body>
     </html>
   );
 }
